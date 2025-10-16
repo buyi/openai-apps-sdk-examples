@@ -1,0 +1,17 @@
+node_modules
+.git
+src
+pizzaz_server_node
+pizzaz_server_python
+solar-system_server_python
+.venv
+*.log
+.DS_Store
+build-all.mts
+vite.config.mts
+vite.host.config.mts
+tsconfig*.json
+package.json
+pnpm-lock.yaml
+README.md
+CLAUDE.md
